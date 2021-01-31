@@ -1,4 +1,4 @@
-# ![logo](assets/logo3.png)BisonCoin
+# ![logo](assets/BisonCoin.png)BisonCoin
 
 Repo containing documents and code for our COMP 4350 Group Project.
 
