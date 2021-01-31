@@ -1,5 +1,5 @@
 * [Home](https://github.com/ZackHolmberg/COMP4350-Project/wiki)
-* [Action Items](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Action-Items)
+* [Meeting Action Items](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Action-Items)
 
 **Contribution Guidelines**
 * [Best Dev Practices](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Guidelines)
