@@ -7,7 +7,7 @@
 **Meetings**
 * [Dev Meetings and Standups](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Dev-Meetings-&-StandUps)
 * [Customer Meetings](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Customer-Meetings)
-* [Meeting Action Items](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Action-Items)
+* [Meeting Action Items](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Meeting-Action-Items)
 
 **Design**
 * [Architecture](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Architecture)
