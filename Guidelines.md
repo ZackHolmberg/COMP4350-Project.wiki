@@ -20,9 +20,9 @@
   - `git commit -m "arbitrary message"`
   - `git rebase -i origin/master`
   - Change `pick` in your new commit (the one that has your arbitrary message), and change it to `s`
-  - Save changes with `esc` then `:` + `w` + `q`
+  - Save changes with `ESC` then `:` + `w` + `q`
   - Then on the next screen, insert a `#` at the start of the line containing your arbitrary commit message.
-  - Next, once again save changes with `esc` then `:` + `w` + `q`
+  - Next, once again save changes with `ESC` then `:` + `w` + `q`
   - Finally, execute `git push --force-with-lease` to push your changes
 
 ## Development Pipeline
