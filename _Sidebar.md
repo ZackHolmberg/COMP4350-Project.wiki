@@ -1,8 +1,8 @@
 * [Home](/wiki)
-* [Action Items] (/wiki/Action-Items)
+* [Action Items](/wiki/Action-Items)
 
 **Contribution Guidelines**
-* [Best Dev Practices] (/wiki/Guidelines)
+* [Best Dev Practices](/wiki/Guidelines)
 
 **Meetings**
 * [Dev Meetings and Standups](/wiki/Dev-Meetings-&-StandUps)
