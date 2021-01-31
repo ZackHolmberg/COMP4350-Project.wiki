@@ -1,9 +1,9 @@
-* [Home](/wiki)
-* [Action Items](/wiki/Action-Items)
+* [Home](https://github.com/ZackHolmberg/COMP4350-Project/wiki)
+* [Action Items](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Action-Items)
 
 **Contribution Guidelines**
-* [Best Dev Practices](/wiki/Guidelines)
+* [Best Dev Practices](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Guidelines)
 
 **Meetings**
-* [Dev Meetings and Standups](/wiki/Dev-Meetings-&-StandUps)
-* [Customer Meetings](/wiki/Customer-Meetings)
+* [Dev Meetings and Standups](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Dev-Meetings-&-StandUps)
+* [Customer Meetings](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Customer-Meetings)
