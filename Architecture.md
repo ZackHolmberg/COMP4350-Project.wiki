@@ -1,3 +1,3 @@
 ## Architecture Diagram
 
-![Architecture](/assets/Architecture.jpg)
+![Architecture](assets/Architecture.jpg)
