@@ -26,7 +26,3 @@ _Needs to be improved_
 - **Micro-servies:** `Python`
 - **Front-end Web app:** `Vue.js, Node.js or Flask?`
 - **Data Storage:** `MongoDB` if needed
-
-## Architecture Diagram
-
-![Architecture](Architecture.jpg)
