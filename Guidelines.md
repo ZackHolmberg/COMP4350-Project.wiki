@@ -3,11 +3,17 @@
 ## Pushing Changes
 
 - Squash all commits before merging into staging
-- The initial commit message should be structured like the following:
+- The commit message that will get merged into staging once work in a feature branch is complete should be structured like the following:
 
-  `<Issue number>:<Issue title>`
+  `<Issue #>:<Issue title>`
 
   `- <Issue description>`
+
+  Example: 
+
+    `Issue 1: Initialize repo and create basic administrative documents`
+  
+    `- Completed administrative tasks such as initializing the repo and create basic administrative documents, such as a README containing project description, tech stack, group members, etc. Additionally, created relevant milestones and labels for use in future issues.`
 
 - Squashing commits on every commit can be done as follows:
   - `git add .` the changes you want to commit
