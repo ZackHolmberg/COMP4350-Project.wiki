@@ -16,14 +16,14 @@ Repo containing documents and code for our COMP 4350 Group Project.
 - The system will be composed of:
   - A front-end web application
   - A collection of microservices
-  - A Blockchain, cryptocurency implementation
+  - A Blockchain, cryptocurrency implementation
   - Data storage, if needed
 
 ## Core Features
 
-- With the BisonCoin app, students will be able to send and recieve to their peers, as well as businesses in order to purchase products.
+- With the BisonCoin app, students will be able to send and receive to their peers, as well as businesses in order to purchase products.
 - Students will be able to use the app to view how much BisonCoin they have in their digital wallet, as well as view their transaction history.
-- Students will be able to act as miners on the blockchain network, earning currency as reward.
+- Students will be able to act as miners on the blockchain network, earning currency as a reward.
 
 ## Tech Stack
 
