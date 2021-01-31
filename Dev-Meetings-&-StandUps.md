@@ -24,3 +24,9 @@
 - Also further refined feature requirements for each component
 
 ## Friday, January 29th
+
+- Finalized project scope
+- Discussed finer-grained implementation details
+- Developed architecture diagram
+- Finalized core features
+- Tentatively planned out work for sprints
