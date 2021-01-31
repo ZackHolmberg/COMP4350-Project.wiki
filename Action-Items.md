@@ -8,5 +8,5 @@
 
 ## To do for February 4th
 
-- [] Finalize the Wiki for Sprint 1 Submission
-- [] Present the Finalized Requirements to TA
+- [ ] Finalize the Wiki for Sprint 1 Submission
+- [ ] Present the Finalized Requirements to TA
