@@ -1,0 +1,26 @@
+# Meeting Minutes
+
+## Monday, January 22nd
+
+- Teammate meet and greet
+- Idea brainstorming
+- Contrasted different ideas
+- Decided on an idea
+- Brainstormed initial features and requirements
+- Created actions items for the next meeting on January 25th
+
+## Monday, January 25th
+
+- Discussed the PR process, including best practices for creating changes to the project. This included:
+  - Submitting a PR for the changes
+  - Having those changes reviewed and signed off/reviewing others' PRs
+  - Merging those changes into `staging`
+  - testing the changes on staging and ensuring everything is all good
+  - merging changes into `master`
+- Discussed general DevOps, how we'll create tickets, handle estimation, etc.
+- Reviewed Sprint 1 grading rubric
+- Discussed potential tech stack
+- Further brainstormed and refined features and requirements
+- Also further refined feature requirements for each component
+
+## Friday, January 29th
