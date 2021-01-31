@@ -33,3 +33,12 @@
 - PRs are merged into the `staging` branch (after all feature branch commits are squashed into one with the above format), where the changes are verified once again.
 - Finally, the single staging commit is merged into the `master` branch.
 - Tentatively, a CI/CD Pipeline will be created for deployments to production (`master`).
+
+## PR Merge Requirements
+
+- Make sure when opening a PR an issue is linked to it.
+- Only merge when at least 2 out of 3 reviewers approve the PR.
+- Out of 2 approvals, 1 approval has to be from someone who has directly worked in the area of the project the PR is based on.
+   - For Front-End get the approval from Madison or Zack
+   - For APIs and microservices: Abhi and Akshay
+   - For Blockchain-related work, Zack's approval is required before merging
