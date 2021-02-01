@@ -17,18 +17,19 @@ Repo containing documents and code for our COMP 4350 Group Project.
   - A front-end web application
   - A collection of microservices
   - A Blockchain, cryptocurrency implementation
-  - Data storage to store user information
+  - Data storage
 
 ## Core Features
 
-- With the BisonCoin app, students will be able to make payments using cryptocurrency to their peers, as well as businesses in order to purchase products.
+- Students will be able to send and receive BisonCoin to their peers, as well as businesses in order to purchase products.
 - Students will be able to use the app to view how much BisonCoin they have in their digital wallet, as well as view their transaction history.
 - Students will be able to act as miners on the blockchain network, earning currency as a reward.
+- Students will be able to create an account and login into the app with their account credentials, as well as manage their account information.
 
 ## Tech Stack
 
 - **Blockchain:** `Python`
-- **Microservices:** `Python and Flask`
+- **Microservices:** `Python, Flask`
 - **Front-end Web app:** `Vue.js & Node.js`
 - **Data Storage:** `MongoDB`
 
