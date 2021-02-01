@@ -1,5 +1,5 @@
 * [Home](https://github.com/ZackHolmberg/COMP4350-Project/wiki)
-
+* [Project Roadmap](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Roadmap)
 
 **Contribution Guidelines**
 * [Best Dev Practices](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Guidelines)
