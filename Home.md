@@ -31,3 +31,6 @@ Repo containing documents and code for our COMP 4350 Group Project.
 - **Micro-servies:** `Python and Flask`
 - **Front-end Web app:** `Vue.js`
 - **Data Storage:** `MongoDB`
+
+## Additional Notes
+- This wiki contains all the information related to the projects. Please use the sidebar to access meeting information, project roadmap and user stories, and design diagrams for the project.
