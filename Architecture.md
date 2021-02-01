@@ -1,3 +1,3 @@
 ## Architecture Diagram
 
-![Architecture](assets/Architecture.jpg)
+![Architecture](https://github.com/ZackHolmberg/COMP4350-Project/blob/master/assets/Architecture.png)
