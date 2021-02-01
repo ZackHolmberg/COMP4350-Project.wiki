@@ -4,11 +4,11 @@
 
 ### Discussions
 
-* Flush out the Requirements for the Implementation
-* Make the requirements into User stories
+* Flush out the requirements for the implementation.
+* Make the requirements into user stories.
 * Decide what part of the project should each team member focus on.
 
 ### Conclusions
 
-* Project was approved by the TA
-* The next Team meeting addressed will address feedback.
+* Project was approved by the TA.
+* The next team meeting addressed will address feedback.
