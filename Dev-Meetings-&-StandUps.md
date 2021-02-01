@@ -30,3 +30,8 @@
 - Developed architecture diagram
 - Finalized core features
 - Tentatively planned out work for sprints
+
+## Sunday, January 31st
+
+- Finalized tentative work for each sprint.
+- Set up project Roadmap on JIRA.
