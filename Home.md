@@ -1,4 +1,4 @@
-# ![logo](assets/Logo2.png)BisonCoin
+# ![logo](https://github.com/ZackHolmberg/COMP4350-Project/blob/master/assets/logo3.png) BisonCoin
 
 Repo containing documents and code for our COMP 4350 Group Project.
 
@@ -29,7 +29,7 @@ Repo containing documents and code for our COMP 4350 Group Project.
 
 - **Blockchain:** `Python`
 - **Microservices:** `Python and Flask`
-- **Front-end Web app:** `Vue.js`
+- **Front-end Web app:** `Vue.js & Node.js`
 - **Data Storage:** `MongoDB`
 
 ## Additional Notes
