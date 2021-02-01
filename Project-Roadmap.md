@@ -28,4 +28,4 @@ This project was determined to support Four Core features:
 - Polishing UI, finishing unfinished work, and writing Acceptance Tests will be the core focus of this sprint.
 
 # RoadMap Visualization
-![RoadMap](assets/ProjectRoadmap.png)
+![RoadMap](https://github.com/ZackHolmberg/COMP4350-Project/blob/master/assets/ProjectRoadmap.png)
