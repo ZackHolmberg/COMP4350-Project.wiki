@@ -6,7 +6,7 @@ This project was determined to support Four Core features:
 1. Manage Transactions
 1. Manage Accounts
 1. Participate in Mining
-1. View Transactions and Wallet Records.
+1. View Transactions and Wallet Records
 
 # How are the Core features divided into Sprints?
 
