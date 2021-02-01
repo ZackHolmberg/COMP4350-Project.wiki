@@ -28,10 +28,6 @@ Repo containing documents and code for our COMP 4350 Group Project.
 ## Tech Stack
 
 - **Blockchian:** `Python`
-- **Micro-servies:** `Python`
-- **Front-end Web app:** `Vue.js, Node.js or Flask` (TBD)
-- **Data Storage:** `MongoDB`, if needed
-
-## Architecture Diagram
-
-![Architecture](assets/Architecture.png)
+- **Micro-servies:** `Python and Flask`
+- **Front-end Web app:** `Vue.js`
+- **Data Storage:** `MongoDB`
