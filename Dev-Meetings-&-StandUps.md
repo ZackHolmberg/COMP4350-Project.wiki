@@ -4,10 +4,10 @@
 
 - Teammate meet and greet
 - Idea brainstorming
-- Contrasted different ideas
-- Decided on an idea
-- Brainstormed initial features and requirements
-- Created actions items for the next meeting on January 25th
+- Contrasted different ideas.
+- Decided on an idea.
+- Brainstormed initial features and requirements.
+- Created action items for the next meeting on January 25th.
 
 ## Monday, January 25th
 
@@ -18,20 +18,24 @@
   - testing the changes on staging and ensuring everything is all good
   - merging changes into `master`
 - Discussed general DevOps, how we'll create tickets, handle estimation, etc.
-- Reviewed Sprint 1 grading rubric
-- Discussed potential tech stack
-- Further brainstormed and refined features and requirements
-- Also further refined feature requirements for each component
+- Reviewed Sprint 1 grading rubric.
+- Discussed potential tech stack.
+- Further brainstormed and refined features and requirements.
+- Also further refined feature requirements for each component.
 
 ## Friday, January 29th
 
-- Finalized project scope
-- Discussed finer-grained implementation details
-- Developed architecture diagram
-- Finalized core features
-- Tentatively planned out work for sprints
+- Finalized project scope.
+- Discussed finer-grained implementation details.
+- Developed architecture diagram.
+- Finalized core features.
+- planned out work for the upcoming sprints.
 
 ## Sunday, January 31st
 
 - Finalized tentative work for each sprint.
 - Set up project Roadmap on JIRA.
+
+## Monday, February 1st
+- Went over the project presentation and proposal.
+- Decided to come up with acceptance criteria for each user story by the next meeting.
