@@ -11,4 +11,4 @@
 ### Conclusions
 
 * Project was approved by the TA.
-* The next team meeting will be feedback for Sprint 1.
+* The next customer meeting will be feedback for Sprint 1.
