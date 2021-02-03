@@ -5,11 +5,11 @@
 * As a student, I want to access my transaction history so that I can view my previous transactions.
 
 ## Mining
-- As a student, I want to have the option to participate in Mining so that I can earn BisonCoin.
-- As a student, I want to leave the mining process to discontinue mining.
+- As a student, I want to have the option to participate in mining so that I can earn BisonCoin.
+- As a student, I want to leave the mining process so that I can discontinue mining.
 
 ## Manage Transactions
-- As a student, I want to be able to make payments using BisonCoin to send cryptocurrency to others.
+- As a student, I want to be able to transfer BisonCoin so that I can send BisonCoin to other users.
 - As a student, I want to have an option to deny a payment so that I don't accept funds I don't want.
 
 ## Account Management
@@ -17,8 +17,8 @@
 - As a student, I want to manage my account so that I can personalize my account.
 
 ## Future Work
-- As a student, I want to use the tap feature to make payments using BisonCoin.
-- As a third-party developer, I want to have access to the BisonCoin API to integrate BisonCoin with my application.
+- As a student, I want to use the tap feature so that I can make payments using BisonCoin.
+- As a third-party developer, I want to have access to the BisonCoin API so that I can integrate BisonCoin with my application.
 
 
 These are the Big user stories that will be further divided into small user stories and tasks. These smaller user stories and tasks will be tracked using Github Issues for visibility and PR references. We are using JIRA for creating the project Roadmap and maintain a backlog of things we want to accomplish by the end of the term. 
