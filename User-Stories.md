@@ -1,6 +1,6 @@
 # User Stories
 
-## Records
+## Transaction/Wallet Records
 * As a student, I want to view my wallet so that I can view how much BisonCoin I have.
 * As a student, I want to access my transaction history so that I can view my previous transactions.
 
@@ -8,7 +8,7 @@
 - As a student, I want to have the option to participate in Mining so that I can earn BisonCoin.
 - As a student, I want to leave the mining process to discontinue mining.
 
-## Transactions
+## Manage Transactions
 - As a student, I want to be able to make payments using BisonCoin to send cryptocurrency to others.
 - As a student, I want to have an option to deny a payment so that I don't accept funds I don't want.
 
