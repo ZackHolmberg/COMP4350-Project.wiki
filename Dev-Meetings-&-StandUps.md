@@ -39,3 +39,6 @@
 ## Monday, February 1st
 - Went over the project presentation and proposal.
 - Decided to come up with acceptance criteria for each user story by the next meeting.
+
+## Wednesday, February 3rd
+- Added acceptance criteria for each user story to proposal.
