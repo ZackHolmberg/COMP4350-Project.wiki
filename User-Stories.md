@@ -1,7 +1,7 @@
 # User Stories
 
 ## Transaction/Wallet Records
-* As a student, I want to view my wallet so that I can view how much BisonCoin I have.
+* As a student, I want to view my wallet so that I can view how much BisonCoin I obtain.
 * As a student, I want to access my transaction history so that I can view my previous transactions.
 
 ## Mining
