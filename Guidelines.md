@@ -15,7 +15,7 @@
   
     `- Completed administrative tasks such as initializing the repo and create basic administrative documents, such as a README containing project description, tech stack, group members, etc. Additionally, created relevant milestones and labels for use in future issues.`
 
-- Squashing commits to keep a clean git history:
+- Squashing commits to keep a clean git history can be done as follows:
   - `git add .` the changes you want to commit
   - `git commit -m "arbitrary message"`
   - `git rebase -i origin/master`
