@@ -15,8 +15,8 @@
   - Submitting a PR for the changes
   - Having those changes reviewed and signed off/reviewing others' PRs
   - Merging those changes into `staging`
-  - testing the changes on staging and ensuring everything is all good
-  - merging changes into `master`
+  - Test the changes in staging and ensuring everything is all good
+  - Merge changes into `master`
 - Discussed general DevOps, how we'll create tickets, handle estimation, etc.
 - Reviewed Sprint 1 grading rubric.
 - Discussed potential tech stack.
@@ -41,4 +41,18 @@
 - Decided to come up with acceptance criteria for each user story by the next meeting.
 
 ## Wednesday, February 3rd
-- Added acceptance criteria for each user story to proposal.
+- Added acceptance criteria to and finalized initial user stories
+- Finalized project proposal and presentation
+
+
+## Friday, February 5th
+- Created and assigned sprint 2 issues
+- Discussed finer-grained implementation details
+- Began designing the UI/UX 
+- Further flushed out which endpoints we will need on a per-service basis 
+
+## Monday, February 8th
+- Reviewed ongoing development
+- Discussed front end architecture
+- Discussed the best implementation for broadcasting a message to clients
+- Set tentative deadlines and next meeting
