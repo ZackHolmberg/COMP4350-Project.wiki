@@ -57,7 +57,7 @@
 - Discussed the best implementation for broadcasting a message to clients
 - Set tentative deadlines and next meeting
 
-## Monday, February 15th
+## Monday, February 15th (Sprint 2 Planning)
 - Discussed plan for the next meeting
 - divided the sprint into two one week sprints 
 - The first sprint will be focused on getting the frontend components ready and Transaction Service 
