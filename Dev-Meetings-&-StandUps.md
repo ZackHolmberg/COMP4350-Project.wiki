@@ -56,3 +56,14 @@
 - Discussed front end architecture
 - Discussed the best implementation for broadcasting a message to clients
 - Set tentative deadlines and next meeting
+
+## Monday, February 15th
+- Discussed plan for the next meeting
+- divided the sprint into two one week sprints 
+- The first sprint will be focused on getting the frontend components ready and Transaction Service 
+- The second sprint will be focused on frontend and mining service
+
+## Wednesday, February 17th (Sprint 2.1 Standup-1)
+- Discussed the best way to implement the Transaction Signing and Transaction Models 
+- Standup where we discussed the blockers we were facing and things that need to be done before the next meeting
+
