@@ -67,3 +67,6 @@
 - Discussed the best way to implement the Transaction Signing and Transaction Models 
 - Standup where we discussed the blockers we were facing and things that need to be done before the next meeting
 
+## Saturday, February 20th (Sprint 2.1 Standup-2)
+- Standup where we discussed the blockers we were facing and things that need to be done before the next meeting
+
