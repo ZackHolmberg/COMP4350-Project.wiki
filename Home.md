@@ -22,7 +22,7 @@ Repo containing documents and code for our COMP 4350 Group Project.
 ## Core Features
 
 1. Manage Transactions:
-    - Students will be able to send and receive BisonCoin to their peers, as well as businesses in order to purchase products.
+    - Students will be able to send/receive BisonCoin to/from their peers, as well as exchange BisonCoin with U of M businesses in order to   purchase products.
 
 2. View Wallet and Transaction History:
     - Students will be able to use the app to view how much BisonCoin they have in their digital wallet, as well as view their transaction history.
