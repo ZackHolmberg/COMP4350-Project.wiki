@@ -13,8 +13,8 @@
 - As a student, I want to have an option to deny a payment so that I don't accept funds I don't want.
 
 ## Manage Account
-- As a student, I want to create an account so that I can use BisonCoin.
-- As a student, I want to manage my account so that I can personalize my account.
+- As a student, I want to create an account so that I can use the BisonCoin app.
+- As a student, I want to manage my account so that I can update my account information.
 - As a student, I want to have access to settings so I can personalize the application functionality.
 
 ## Future Work
