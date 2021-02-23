@@ -22,7 +22,7 @@
 - As a third-party developer, I want to have access to the BisonCoin API so that I can integrate BisonCoin with my application.
 
 
-These are the Big user stories that will be further divided into small user stories and tasks. These smaller user stories and tasks will be tracked using Github Issues for visibility and PR references. We are using JIRA for creating the project Roadmap and maintain a backlog of things we want to accomplish by the end of the term. 
+These user stories will be divided into dev tasks and those tasks will be tracked using Github Issues for visibility and PR references.
 
 ## Tentative Sprint schedule (Subject to change as the project progresses)
 
