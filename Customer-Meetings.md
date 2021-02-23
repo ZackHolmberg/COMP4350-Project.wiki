@@ -1,10 +1,10 @@
 # Sprint 1
 
-## Tuesday 26th
+## Tuesday January 26th
 
 ### Discussions
 
-* Flush out the requirements for the implementation.
+* Flesh out the requirements for the implementation.
 * Make the requirements into user stories.
 * Decide what part of the project should each team member focus on.
 
@@ -12,3 +12,16 @@
 
 * Project was approved by the TA.
 * The next customer meeting will be feedback for Sprint 1.
+
+## Thursday February 4th
+
+### Discussions
+
+* Went over our repo.
+* Customer evaluated our progress for sprint 1.
+
+### Conclusions
+
+* TA graded our sprint 1 work.
+* The next customer meeting will be to go over any questions we have for sprint 2.
+
