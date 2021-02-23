@@ -1,6 +1,6 @@
 # User Stories
 
-## View Wallet and Transaction History:
+## View Wallet and Transaction History
 - As a student, I want to view my wallet so that I can see how much BisonCoin I have.
 - As a student, I want to view my transaction history so that I can view details about my previous transactions.
 
