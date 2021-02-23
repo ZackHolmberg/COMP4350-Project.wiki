@@ -15,6 +15,7 @@
 ## Account Management
 - As a student, I want to create an account so that I can use BisonCoin.
 - As a student, I want to manage my account so that I can personalize my account.
+- As a student, I want to have access to settings so I can personalize the application functionality.
 
 ## Future Work
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
