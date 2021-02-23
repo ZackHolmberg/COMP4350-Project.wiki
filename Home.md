@@ -15,7 +15,9 @@ Repo containing documents and code for our COMP 4350 Group Project.
 
 ## Project Description
 
-- BisonCoin is a new cryptocurrency intended for use by University of Manitoba students to exchange on campus between each other or a variety of products at all campus businesses, including all food outlets and the book store!
+- BisonCoin is a new cryptocurrency intended for use by University of Manitoba students to exchange on campus between each other or to purchase a variety of products at all campus businesses, such as food outlets and the book store!
+- It will provide a secure and decentralized medium of exchange for students to use on campus. 
+- Additionally, our BisonCoin applications will leverage our collection of independent microservices to provide users with an interface to use the cryptocurrency.
 
 - The system will be composed of:
   - A front-end web application
