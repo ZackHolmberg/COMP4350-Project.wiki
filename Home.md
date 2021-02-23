@@ -28,7 +28,7 @@ Repo containing documents and code for our COMP 4350 Group Project.
     - Students will be able to view how much BisonCoin they obtain in their digital wallet, as well as view their transaction history.
 
 3. Participate In Mining:
-    - Students will be able to act as miners on the blockchain network, earning currency as a reward.
+    - Students will be able to act as miners on the blockchain network, earning BisonCoin as a reward.
 
 4. Manage Account:
     - Students will be able to create an account, login into the app with their credentials, and manage their account information.
