@@ -5,8 +5,8 @@
 * As a student, I want to view my transaction history so that I can view details about my previous transactions.
 
 ## Participate In Mining
-- As a student, I want to have the option to participate in mining so that I can earn BisonCoin.
-- As a student, I want to leave the mining process so that I can discontinue mining.
+- As a student, I want to be able to join the mining network so that I can earn rewards by mining blocks.
+- As a student, I want to be able to leave the mining network so that I can stop my device from mining.
 
 ## Manage Transactions
 - As a student, I want to be able to transfer BisonCoin so that I can send BisonCoin to other users.
