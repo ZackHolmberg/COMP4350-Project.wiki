@@ -21,9 +21,16 @@ Repo containing documents and code for our COMP 4350 Group Project.
 
 ## Core Features
 
+1. Manage Transactions:
 - Students will be able to send and receive BisonCoin to their peers, as well as businesses in order to purchase products.
+
+2. View Wallet and Transaction History:
 - Students will be able to use the app to view how much BisonCoin they have in their digital wallet, as well as view their transaction history.
+
+3. Participate In Mining:
 - Students will be able to act as miners on the blockchain network, earning currency as a reward.
+
+4. Manage Account:
 - Students will be able to create an account and login into the app with their account credentials, as well as manage their account information.
 
 ## Tech Stack
