@@ -2,6 +2,10 @@
 
 Repo containing documents and code for our COMP 4350 Group Project.
 
+## Team Name
+
+- Team AMAZ(e)
+
 ## Members
 
 - Abhi Sachdev ([GitHub](https://github.com/abhisachdev17))
