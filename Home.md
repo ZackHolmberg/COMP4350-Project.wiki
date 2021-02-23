@@ -25,7 +25,7 @@ Repo containing documents and code for our COMP 4350 Group Project.
     - Students will be able to send/receive BisonCoin to/from their peers, as well as exchange BisonCoin with U of M businesses in order to   purchase products.
 
 2. View Wallet and Transaction History:
-    - Students will be able to use the app to view how much BisonCoin they have in their digital wallet, as well as view their transaction history.
+    - Students will be able to view how much BisonCoin they obtain in their digital wallet, as well as view their transaction history.
 
 3. Participate In Mining:
     - Students will be able to act as miners on the blockchain network, earning currency as a reward.
