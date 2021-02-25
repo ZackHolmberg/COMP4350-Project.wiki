@@ -75,7 +75,7 @@
 - Revisited mining implementation
 - Discussed and enacted some design shifts
 
- ## Wednesday, February 24th 
+ ## Wednesday, February 24th (Sprint 2 Retrospective)
 - Developed class diagrams
 - Developed architecture block diagrams
 - Developed sequence diagrams for each user story
