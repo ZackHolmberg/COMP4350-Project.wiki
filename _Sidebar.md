@@ -14,3 +14,4 @@
 * [Architecture](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Architecture)
 * [Sequence Diagrams](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Sequence-Diagrams)
 * [Class Diagram](https://github.com/ZackHolmberg/COMP4350-Project/wiki/Class-Diagram)
+* [UI Flow](https://github.com/ZackHolmberg/COMP4350-Project/wiki/UI-Flow)
