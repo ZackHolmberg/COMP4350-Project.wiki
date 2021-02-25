@@ -1,1 +1,1 @@
-# Class Diagram for BisonCoin
+### Class Diagram for BisonCoin
