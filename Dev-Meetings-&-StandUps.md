@@ -70,3 +70,15 @@
 ## Saturday, February 20th (Sprint 2.1 Standup-2)
 - Standup where we discussed the blockers we were facing and things that need to be done before the next meeting
 
+## Monday, February 22nd (Sprint 2.2 Standup-1)
+- Revisited transaction signing implementation
+- Revisited mining implementation
+- Discussed and enacted some design shifts
+
+ ## Wednesday, February 24th 
+- Developed class diagrams
+- Developed architecture block diagrams
+- Developed sequence diagrams for each user story
+- Developed test plan
+- Fleshed out GitHub Issues
+- Did some Sprint 3 planning
