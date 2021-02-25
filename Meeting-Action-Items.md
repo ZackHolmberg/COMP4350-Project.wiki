@@ -15,3 +15,9 @@
 
 - [x] Finalize the Application Architecture
 - [x] Complete Docker initialization and Share experience
+
+## To do for February 24th
+
+- [x] Finalize the Design Documentation
+- [x] Complete the test plan
+- [x] Prepare for Sprint 2 Review
