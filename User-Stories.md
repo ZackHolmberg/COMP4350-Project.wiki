@@ -10,7 +10,6 @@
 
 ## Manage Transactions
 - As a student, I want to be able to transfer BisonCoin so that I can send currency to other users.
-- As a student, I want to have an option to deny a payment so that I don't accept funds I don't want.
 
 ## Manage Account
 - As a student, I want to create an account so that I can use the BisonCoin app.
@@ -40,7 +39,6 @@ These user stories will be divided into dev tasks and those tasks will be tracke
 **Sprint 4:**
 
 - As a student, I want to have access to settings so I can personalize the application functionality.
-- As a student, I want to have an option to deny a payment so that I don't accept funds I don't want.
 - Clean up code and project.
 - Finish any tasks that were not able to be completed in required sprint.
 
