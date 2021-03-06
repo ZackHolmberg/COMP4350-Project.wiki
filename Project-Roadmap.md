@@ -23,7 +23,6 @@ This project was determined to support Four Core features:
 ## Sprint 3 (Core Functionality)
 - This Sprint will focus on managing account, view wallet and transaction history features, and participate in mining.
 - By the end of this sprint, users can create accounts and view their past transaction history.
-- Users will also have the ability to deny incoming transactions from other students. 
 - We also aim to have client-side mining functionality.
 
 ## Sprint 4 (Polish and Present)
