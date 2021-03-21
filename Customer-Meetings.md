@@ -1,6 +1,6 @@
 # Sprint 1
 
-## Tuesday January 26th
+## Tuesday, January 26th
 
 ### Discussions
 
@@ -13,7 +13,7 @@
 * Project was approved by the TA.
 * The next customer meeting will be feedback for Sprint 1.
 
-## Thursday February 4th
+## Thursday, February 4th
 
 ### Discussions
 
@@ -24,4 +24,13 @@
 
 * TA graded our sprint 1 work.
 * The next customer meeting will be to go over any questions we have for sprint 2.
+
+# Sprint 2
+
+## Thursday, February 25th
+* TA graded our sprint 2 work.
+* Received feedback on making blockchain node scalable with at least one backup node.
+
+
+
 
