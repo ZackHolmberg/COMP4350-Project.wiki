@@ -82,3 +82,35 @@
 - Developed test plan
 - Fleshed out GitHub Issues
 - Did some Sprint 3 planning
+
+ ## Friday, February 26th (Sprint 3.1 Kickoff)
+- Discuss feature priorities
+- Plan sprint 3.1
+- Divvy up work amongst group members
+
+## Tuesday, March 2
+- Sprint 3.1 mid-week tag-up
+- Discuss tech seminar
+
+## Saturday, March 6
+- Sprint 3.1 retro
+- Sprint 3.2 planning
+- Design/implementation discussion and decisions
+
+## Monday, March 8th
+- Tech seminar discussion, planning and task delegation
+
+## Monday, March 15th
+- Sprint 3.3 planning. Prioritized transaction history, logout and verification testing
+- Sprint 4 planning
+
+## Monday, March 22nd
+- Discussed outstanding items to do, including logout, QA walkthrough, and client checking for new transactions
+- Planned documentation changes
+
+# Wednesday, March 24th
+- Sprint 3 wrapup
+- Update documentation
+- Verified app functionality
+- Planned and practised demo
+- Shipped Sprint 3 code to production (master branch)
