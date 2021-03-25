@@ -14,7 +14,7 @@
 ## Manage Account
 - As a student, I want to create an account so that I can use the BisonCoin app.
 - As a student, I want to manage my account so that I can update my account information.
-- As a student, I want to login/logout of my account so that I can only use the application when I want.
+- As a student, I want the ability to log out so that I can leave my account.
 
 ## Future Work
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
