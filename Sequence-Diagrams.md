@@ -22,7 +22,7 @@
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20%20Leave%20Mining.png)
 
 
-## Wallet Amount and Transaction History Flow 
+## Wallet Amount and Transaction History User Story 
 
 ### Wallet Amount Sequence
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20View%20wallet.png)
