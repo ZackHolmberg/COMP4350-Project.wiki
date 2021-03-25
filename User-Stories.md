@@ -14,6 +14,7 @@
 ## Manage Account
 - As a student, I want to create an account so that I can use the BisonCoin app.
 - As a student, I want to manage my account so that I can update my account information.
+- As a student, I want to login/logout of my account so that I can only use the application when I want.
 
 ## Future Work
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
@@ -34,6 +35,7 @@ These user stories will be divided into dev tasks and those tasks will be tracke
 - As a student, I want to view my transaction history so that I can view details about my previous transactions.
 - As a student, I want to create an account so that I can use the BisonCoin app.
 - As a student, I want to manage my account so that I can update my account information.
+- As a student, I want to login/logout of my account so that I can only use the application when I want.
 
 **Sprint 4:**
 
