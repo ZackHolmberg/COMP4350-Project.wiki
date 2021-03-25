@@ -25,7 +25,7 @@
 ## Wallet Amount and Transaction History Flow 
 
 ### Wallet Amount Sequence
-![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Wallet%20Amount.png)
+![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20View%20wallet.png)
 
 ### Transaction History Sequence
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Transaction%20History.png)
