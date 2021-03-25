@@ -28,6 +28,3 @@ This project was determined to support Four Core features:
 ## Sprint 4 (Polish and Present)
 - This Sprint will be about making the BisonCoin production-ready.
 - Polishing UI and finishing any outstanding work.
-
-# RoadMap Visualization
-![RoadMap](https://github.com/ZackHolmberg/COMP4350-Project/blob/master/assets/ProjectRoadmap.png)
