@@ -2,7 +2,7 @@
 
 ## Account Management User Story
 ### Create Account Sequence
-![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20%20Create%20Account.png)
+![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Create%20Account.png)
 
 ### Login Sequence
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20%20Login.png)
