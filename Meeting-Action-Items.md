@@ -23,4 +23,4 @@
 - [x] Prepare for Sprint 2 Review
 
 ## To do for March 22nd
-- [ ] merge PRs for assigned work before the meeting 
+- [x] merge PRs for assigned work before the meeting 
