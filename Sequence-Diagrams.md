@@ -5,7 +5,7 @@
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Create%20Account.png)
 
 ### Login Sequence
-![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-20Login.png)
+![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Login.png)
 
 ### Logout Sequence
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Logout.png)
@@ -19,4 +19,4 @@
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Mining.png)
 
 ### Leave Mining Network Flow
-![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Leave%20Mining.png)
+![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20%20Leave%20Mining.png)
