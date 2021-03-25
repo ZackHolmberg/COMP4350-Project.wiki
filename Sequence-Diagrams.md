@@ -30,7 +30,7 @@
 ### Transaction History Sequence
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Transaction%20History.png)
 
-## Transaction BisonCoin User Stories
+## Transaction User Stories
 
 ### Transfer BisonCoin Sequence
 ![Sequence-Diagram](https://github.com/ZackHolmberg/COMP4350-Project/blob/staging/assets/Sequence%20-%20Transfer.png)
