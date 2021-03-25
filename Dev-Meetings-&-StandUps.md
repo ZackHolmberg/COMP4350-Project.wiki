@@ -75,7 +75,7 @@
 - Revisited mining implementation
 - Discussed and enacted some design shifts
 
- ## Wednesday, February 24th (Sprint 2 Retrospective)
+## Wednesday, February 24th (Sprint 2 Retrospective)
 - Developed class diagrams
 - Developed architecture block diagrams
 - Developed sequence diagrams for each user story
@@ -83,7 +83,7 @@
 - Fleshed out GitHub Issues
 - Did some Sprint 3 planning
 
- ## Friday, February 26th (Sprint 3.1 Kickoff)
+## Friday, February 26th (Sprint 3.1 Kickoff)
 - Discuss feature priorities
 - Plan sprint 3.1
 - Divvy up work amongst group members
@@ -108,7 +108,7 @@
 - Discussed outstanding items to do, including logout, QA walkthrough, and client checking for new transactions
 - Planned documentation changes
 
-# Wednesday, March 24th
+## Wednesday, March 24th
 - Sprint 3 wrapup
 - Update documentation
 - Verified app functionality
