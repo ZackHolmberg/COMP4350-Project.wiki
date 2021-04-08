@@ -21,10 +21,9 @@
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
 - As a third-party developer, I want to have access to the BisonCoin API so that I can integrate BisonCoin with my application.
 
-
 These user stories will be divided into dev tasks and those tasks will be tracked using Github Issues for visibility and PR references.
 
-## Tentative Sprint schedule (Subject to change as the project progresses)
+## Sprint schedule
 
 **Sprint 2:**
 - As a student, I want to view my wallet so that I can see how much BisonCoin I have.
@@ -47,4 +46,5 @@ These user stories will be divided into dev tasks and those tasks will be tracke
 **Backlog:**
 
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
+- As a student, I want to have settings so that I can personalize my account.
 - As a third-party developer, I want to have access to the BisonCoin API so that I can integrate BisonCoin with my application.
