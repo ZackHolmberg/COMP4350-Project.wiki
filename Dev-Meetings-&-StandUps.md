@@ -114,3 +114,21 @@
 - Verified app functionality
 - Planned and practised demo
 - Shipped Sprint 3 code to production (master branch)
+
+## Tuesday, March 30th
+- Sprint 4 planning
+- Assigned issues
+- Discussed blockchain backup solution
+
+## Thursday, April 1st
+- Discussed blockchain backup investigation
+- Finalized blockchain backup solution
+
+## Monday, April 5th
+- Discuss work remaining for Sprint 4
+- Assign remaining work
+
+## Wednesday, April 7th
+- Update documentation diagrams
+- Finished & Reviewed Sprint 4 Work
+- Held Sprint 4 Retroactive
