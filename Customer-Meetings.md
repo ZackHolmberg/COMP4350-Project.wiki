@@ -31,6 +31,10 @@
 * TA graded our sprint 2 work.
 * Received feedback on making blockchain node scalable with at least one backup node.
 
+# Sprint 3
 
+## Thursday, March 25th
+* Demoed our application to customer.
+* TA evaluated our progress for sprint 3.
 
 
