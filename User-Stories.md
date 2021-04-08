@@ -20,7 +20,7 @@
 ## Future Work
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
 - As a student, I want to have settings so that I can personalize my account.
-- As a third-party developer, I want to have access to the BisonCoin API so that I can integrate BisonCoin with my application.
+- As a student, I want to have contacts so that I can transfer BisonCoin to users I know.
 
 These user stories will be divided into dev tasks and those tasks will be tracked using Github Issues for visibility and PR references.
 
@@ -48,4 +48,4 @@ These user stories will be divided into dev tasks and those tasks will be tracke
 
 - As a student, I want to use the tap feature so that I can make payments using BisonCoin.
 - As a student, I want to have settings so that I can personalize my account.
-- As a third-party developer, I want to have access to the BisonCoin API so that I can integrate BisonCoin with my application.
+- As a student, I want to have contacts so that I can transfer BisonCoin to users I know.
