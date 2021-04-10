@@ -16,13 +16,14 @@ The entire code for the frontend and the microservices is packaged into Docker c
 - Navigate to the `src` folder.
 - Use the `docker-compose pull` to pull the docker images followed by `docker-compose up` to run the images.
 - Navigate to `localhost:8080` to access the web app.
+- The Nginx reverse proxy will be hosted on port 80 of the localhost. So any request to the microservices can be made using `localhost\{microservice_name}\{route}`
 
-### Notes on testing
-## Testing Backend
+## Notes on testing
+### Testing Backend
 - use the `requirements.txt` file to install all the dependencies needed.
 - use the command `python -m pytest` in the folder for individual microservices to test the microservices. For example to test `blockchain` go to the `src/backend/blockchain` folder and use the command.
 - you can also use `run_tests.py` file on windows to run all the tests and get the code coverage.
 
-## Testing Frontend
+### Testing Frontend
 - As some frontend state is shared across the browser, if you are running the application make sure different users are logged in using different incognito windows.
 
