@@ -20,7 +20,7 @@ The entire code for the frontend and the microservices is packaged into Docker c
 ### Notes on testing
 ## Testing Backend
 - use the `requirements.txt` file to install all the dependencies needed.
-- run `pytest` in the folder for individual microservice to test the individual microservices.
+- use the command `python -m pytest` in the folder for individual microservices to test the microservices. For example to test `blockchain` go the `src/backend/blockchain` folder and use the command.
 - you can also use `run_tests.py` file on windows to run all the tests and get the code coverage.
 
 ## Testing Frontend
