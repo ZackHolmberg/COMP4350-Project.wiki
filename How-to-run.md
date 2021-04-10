@@ -3,7 +3,7 @@ The entire code for the frontend and the microservices is packaged into Docker c
 
 ### Project Dependencies
 - Docker installed on the device. Docker is needed to run the containers.
-- docker-compose to run or pull the images, as the images need specific configurations, use the provided `docker-compose.yml` file.
+- docker-compose to run or pull the images. As the images need specific configurations, use the provided `docker-compose.yml` file.
 
 ### Using the Github repo
 - Clone the Github repo.
