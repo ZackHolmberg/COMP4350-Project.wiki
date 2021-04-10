@@ -25,5 +25,6 @@ The entire code for the frontend and the microservices is packaged into Docker c
 - you can also use `run_tests.py` file on windows to run all the tests and get the code coverage.
 
 ### Testing Frontend
-- As some frontend state is shared across the browser, if you are running the application make sure different users are logged in using different incognito windows.
+- As some frontend state is shared across the browser if you are running the application and you want to have two different users logged in at once, at least one of these sessions **must** be in an incognito mode window/tab. Unintended functionality will occur if at least one user is not in an incognito tab. 
+- To run the frontend acceptance tests, navigate to the `frontend` directory within the repo in your terminal. Then, run `npm run test:e2e`. A cypress window will open. To run and watch all tests, click the "run 14 integration tests" button.  
 
