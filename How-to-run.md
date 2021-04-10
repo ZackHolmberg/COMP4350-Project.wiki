@@ -1,7 +1,7 @@
 ## Instructions on how to run the project
 The entire code for the frontend and the microservices is packaged into Docker containers which makes running the program really simple.
 
-### Things needed to run
+### Project Dependencies
 - Docker installed on the device. Docker is needed to run the containers.
 - docker-compose to run or pull the images, as the images need specific configurations, use the provided `docker-compose.yml` file.
 
